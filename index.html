@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MOMENTO · 时光刻度</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='16' fill='%230f1a2e'/><path d='M16 7v9l6 4' stroke='%23d4af37' stroke-width='2.5' fill='none'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky"></div>
+<div class="container">
+  <header><div class="logo">MOMENTO</div><div class="sub">时光刻度 · 记住每一个值得期待的日子</div></header>
+  <section class="clock-hero">
+    <div class="now-time" id="nowTime">00:00:00</div>
+    <div class="now-date" id="nowDate"></div>
+  </section>
+  <section class="add">
+    <input type="text" id="evName" placeholder="事件名称，例如：跨年">
+    <input type="date" id="evDate">
+    <button id="addBtn">添加倒计时</button>
+  </section>
+  <section class="events" id="events"></section>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
